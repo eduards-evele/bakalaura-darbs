@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="delay-java:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/delay_java_jar</output-path>
+    <root id="archive" name="delay-java.jar">
+      <element id="module-output" name="delay-java" />
+    </root>
+  </artifact>
+</component>
